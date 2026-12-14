@@ -1,0 +1,22 @@
+Audio credits (all CC0 / public domain - no attribution required, credited anyway with thanks)
+
+Sound effects: Kenney Vleugels (kenney.nl) - Impact Sounds, Interface Sounds, UI Audio,
+  RPG Audio, Casino Audio, Digital Audio packs. CC0.
+Music (opengameart.org, CC0):
+  lobby.ogg   - "Two Left Socks" by congusbongus
+  idle.ogg    - "Wacky Idlings"
+  work.ogg    - "Wacky Workings"
+  wobble.ogg  - "Wacky Wobblings"
+  fridge.ogg  - "The Fridge Is Hungry"
+  spacy.ogg   - "SpacyLoop" by ElectronicFreaker
+  panic.ogg   - "Panic mode" by Breadman
+  assault.ogg - "Assault"
+
+FONT
+  Bungee by David Jonathan Ross / The Bungee Project Authors - SIL Open Font License 1.1 (fonts/Bungee-OFL.txt)
+  https://github.com/google/fonts/tree/main/ofl/bungee
+
+Fonts (SIL Open Font License 1.1, see fonts/*-OFL.txt):
+- Gochi Hand - Juan Pablo del Peral (Huerta Tipografica)
+- Rubik Wet Paint - The Rubik Filtered Project Authors
+- Creepster - Font Diner, Inc

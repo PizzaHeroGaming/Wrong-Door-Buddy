@@ -59,6 +59,10 @@ Controller support is in (still being tested). Full rules are in the game under 
 
 Found a bug or have an idea? [Open an issue](https://github.com/PizzaHeroGaming/Wrong-Door-Buddy/issues).
 
+## Privacy
+
+The game server keeps anonymous play counts (how many people play, how long, how high they get) so I can see what's working. The game makes a random ID on first run to tell players apart; no names, emails or IP addresses are stored. The update check talks to GitHub.
+
 ## Credits
 
 Made by **Pizza Hero Gaming**. Built with [Godot Engine](https://godotengine.org). Music, sounds, textures and fonts are CC0 / SIL Open Font License; see [CREDITS.txt](CREDITS.txt).
